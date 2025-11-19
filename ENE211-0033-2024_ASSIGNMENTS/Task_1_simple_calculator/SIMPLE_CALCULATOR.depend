@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1763581060 source:e:\c\assignments\simple_calculator\main.cpp
+	<stdio.h>
+	<math.h>
+
